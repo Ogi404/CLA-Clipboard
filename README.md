@@ -4,7 +4,7 @@ A tablet clipboard for recording what happens during a Brazilian jiu-jitsu train
 
 **Open it:** https://ogi404.github.io/CLA-Clipboard/
 
-## What it does
+## What CLA Clipboard does
 
 - Set up the athletes for a session, then pick the session day, game, round and focal athlete.
 - Record each observed action with a single tap. The buttons describe what was seen, not what the athlete intended.

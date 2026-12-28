@@ -12,7 +12,7 @@ A tablet clipboard for recording what happens during a Brazilian jiu-jitsu train
 - Undo the last entry if you tap the wrong button.
 - Export the session as tab-separated values: copy it, preview it, or download it, then paste it straight into a spreadsheet.
 
-## How it's built
+## How CLA Clipboard is built
 
 - One self-contained `index.html` file. No build step, no dependencies, no server.
 - Works offline once the page has loaded.

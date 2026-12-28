@@ -18,7 +18,7 @@ A tablet clipboard for recording what happens during a Brazilian jiu-jitsu train
 - Works offline once the page has loaded.
 - Data stays on the device in the browser's local storage. Nothing is sent anywhere.
 
-## Run it locally
+## Run CLA Clipboard locally
 
 Download `index.html` and open it in a browser.
 
